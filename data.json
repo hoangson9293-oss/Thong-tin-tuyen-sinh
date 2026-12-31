@@ -23,7 +23,7 @@
       "title": "Văn bằng 2 ngành Ngôn ngữ Anh",
       "summary": "Chương trình đào tạo dành cho người đã có ít nhất một bằng tốt nghiệp Đại học, giúp nâng cao năng lực ngoại ngữ và mở rộng cơ hội nghề nghiệp trong giảng dạy, biên phiên dịch và quản trị.",
       "image": "images/course-english.svg",
-      "googleFormUrl": "",
+      "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSedQaicGt0tSP8QSm-ATwajk3N3oGVFYLgF75laaf7k6t-gqw/viewform?usp=header",
       "registerButtonText": "Đăng ký Văn bằng 2 (Google Form)",
       "courseIds": [
         "vb2-ngon-ngu-anh"
@@ -36,7 +36,7 @@
       "title": "Tuyển sinh Thạc sĩ Giáo dục Tiểu học và Quản lý Giáo dục",
       "summary": "Chương trình đào tạo trình độ Thạc sĩ dành cho giáo viên, cán bộ quản lý giáo dục và học viên mong muốn nâng cao trình độ chuyên môn, nghiệp vụ nghiên cứu và quản lý tại các cơ sở giáo dục.",
       "image": "images/course-master.svg",
-      "googleFormUrl": "",
+      "googleFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSedQaicGt0tSP8QSm-ATwajk3N3oGVFYLgF75laaf7k6t-gqw/viewform?usp=header",
       "registerButtonText": "Đăng ký Thạc sĩ (Google Form)",
       "courseIds": [
         "thac-si-giao-duc-tieu-hoc",
