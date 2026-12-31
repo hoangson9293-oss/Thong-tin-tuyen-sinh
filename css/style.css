@@ -1,0 +1,109 @@
+/* Tùy chỉnh giao diện tông màu trắng trang nhã - Đại Học Huế */
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Merriweather:wght@700;900&display=swap');
+
+:root {
+  --hue-red: #C8102E;
+  --hue-red-dark: #9B0B23;
+  --hue-red-soft: #FEF2F2;
+  --text-main: #0F172A;
+  --text-muted: #475569;
+  --border-light: #E2E8F0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #FFFFFF;
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-heading {
+  font-family: 'Merriweather', Georgia, serif;
+}
+
+.text-hue {
+  color: var(--hue-red);
+}
+
+.bg-hue {
+  background-color: var(--hue-red);
+}
+
+.bg-hue:hover {
+  background-color: var(--hue-red-dark);
+}
+
+.border-hue {
+  border-color: var(--hue-red);
+}
+
+/* Hiệu ứng thẻ tinh tế trên nền trắng */
+.card-elevated {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.card-elevated:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px -12px rgba(15, 23, 42, 0.12);
+  border-color: #FECACA;
+}
+
+.course-link-item {
+  transition: all 0.2s ease;
+}
+
+.course-link-item:hover {
+  background-color: #FFF5F5;
+  border-color: #FCA5A5;
+  transform: translateX(3px);
+}
+
+/* Toast notification */
+#toast-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.toast-item {
+  background: #0F172A;
+  color: #FFFFFF;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.2);
+  animation: fadeInUp 0.25s ease forwards;
+  max-width: 360px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Admin tabs */
+.admin-tab-btn.active {
+  background-color: #C8102E;
+  color: #FFFFFF;
+  border-color: #C8102E;
+}
+
+.whitespace-pre-line-content {
+  white-space: pre-line;
+}

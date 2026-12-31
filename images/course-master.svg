@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="masBg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#FEF2F2"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#masBg)"/>
+  <circle cx="110" cy="80" r="80" fill="#FEE2E2" opacity="0.65"/>
+  <circle cx="535" cy="295" r="85" fill="#F1F5F9"/>
+  <!-- Graduation Cap & Diploma -->
+  <g transform="translate(155, 58)">
+    <!-- Diploma Card -->
+    <rect x="45" y="135" width="240" height="122" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <rect x="72" y="164" width="120" height="12" rx="6" fill="#E2E8F0"/>
+    <rect x="72" y="188" width="165" height="10" rx="5" fill="#F1F5F9"/>
+    <rect x="72" y="208" width="140" height="10" rx="5" fill="#F1F5F9"/>
+    <!-- Gold Seal -->
+    <circle cx="242" cy="212" r="24" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+    <circle cx="242" cy="212" r="14" fill="#F59E0B"/>
+    <!-- Mortarboard Cap -->
+    <polygon points="165,24 300,82 165,140 30,82" fill="#C8102E"/>
+    <path d="M88 108 V148 C88 164 242 164 242 148 V108" fill="#991B1B"/>
+    <!-- Tassel -->
+    <line x1="276" y1="92" x2="276" y2="152" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="276" cy="156" r="7" fill="#F59E0B"/>
+  </g>
+</svg>

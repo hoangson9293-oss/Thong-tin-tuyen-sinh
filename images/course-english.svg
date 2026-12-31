@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="engBg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF1F2"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#engBg)"/>
+  <circle cx="540" cy="70" r="85" fill="#FFE4E6" opacity="0.7"/>
+  <circle cx="95" cy="300" r="75" fill="#E2E8F0" opacity="0.5"/>
+  <g transform="translate(185, 62)">
+    <!-- Stylized Globe -->
+    <circle cx="135" cy="116" r="88" fill="#FFFFFF" stroke="#C8102E" stroke-width="3"/>
+    <ellipse cx="135" cy="116" rx="44" ry="88" stroke="#FDA4AF" stroke-width="2"/>
+    <line x1="47" y1="116" x2="223" y2="116" stroke="#FDA4AF" stroke-width="2"/>
+    <path d="M62 77 C95 93 175 93 208 77" stroke="#FDA4AF" stroke-width="2"/>
+    <path d="M62 155 C95 139 175 139 208 155" stroke="#FDA4AF" stroke-width="2"/>
+    <!-- Floating Crimson Speech Badge with crisp vector "A" & accent lines -->
+    <rect x="176" y="18" width="112" height="66" rx="16" fill="#C8102E"/>
+    <polygon points="196,82 212,82 192,98" fill="#C8102E"/>
+    <!-- Vector letter A -->
+    <path d="M204 64 L216 36 L228 64 M208 55 H224" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Decorative speech lines -->
+    <rect x="240" y="40" width="32" height="5" rx="2.5" fill="#FFFFFF" opacity="0.9"/>
+    <rect x="240" y="51" width="24" height="5" rx="2.5" fill="#FECACA"/>
+    <rect x="240" y="61" width="28" height="4" rx="2" fill="#FECACA" opacity="0.7"/>
+    <!-- Open Book -->
+    <path d="M25 184 C60 172 105 176 135 196 C165 176 210 172 245 184 V228 C210 216 165 220 135 236 C105 220 60 216 25 228 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+    <line x1="135" y1="196" x2="135" y2="236" stroke="#CBD5E1" stroke-width="2"/>
+    <line x1="50" y1="197" x2="112" y2="204" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="50" y1="210" x2="104" y2="216" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="158" y1="204" x2="220" y2="197" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+    <line x1="166" y1="216" x2="220" y2="210" stroke="#E2E8F0" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
